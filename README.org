@@ -1,0 +1,1 @@
+Repository for confirming the [[https://github.com/dependabot/dependabot-core/issues/11320][bug]] preventing Dependabot from updating the =Containerfile=

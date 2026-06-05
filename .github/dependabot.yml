@@ -1,0 +1,32 @@
+version: 2
+updates:
+- package-ecosystem: docker
+  directory: /c0
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
+- package-ecosystem: docker
+  directory: /c1
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
+- package-ecosystem: docker
+  directory: /c2
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
+- package-ecosystem: docker
+  directory: /d0
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
+- package-ecosystem: docker
+  directory: /d1
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
+- package-ecosystem: docker
+  directory: /d2
+  schedule:
+    interval: cron
+    cronjob: 0 3 1 * *
